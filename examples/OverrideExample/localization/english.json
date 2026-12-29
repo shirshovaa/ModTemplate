@@ -1,0 +1,4 @@
+{
+  "DisplayName": "CLML override example",
+  "Description": "Optional diagnostic override of SetOfficersInCabin. Calls the original once. CLML reports conflicts with another enabled declaration of this function."
+}

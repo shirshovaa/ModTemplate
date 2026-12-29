@@ -1,0 +1,21 @@
+{
+  "DisplayName": "CLML Mod Template",
+  "Description": "An empty example mod for Caribbean Legend 2.0. Demonstrates settings, localization, lifecycle, events, hooks and owned resources without changing gameplay.",
+  "GroupDiagnostics": "Diagnostics",
+  "GroupValues": "Example values",
+  "DiagnosticsTitle": "Detailed logging",
+  "DiagnosticsHelp": "Write example values to the script log when a location or save event requests an update. Registration and cleanup are always recorded.",
+  "ModeTitle": "Example mode",
+  "ModeHelp": "Normal includes a caption and counter. Compact writes only the value. Verbose adds lifecycle diagnostics.",
+  "ModeNormal": "Normal",
+  "ModeVerbose": "Verbose",
+  "CaptionTitle": "Example text",
+  "CaptionHelp": "A log caption, up to 80 characters. An empty value is valid.",
+  "CountTitle": "Integer multiplier",
+  "CountHelp": "Integer from 1 to 10, step 1. Used in the example calculation.",
+  "GainTitle": "Decimal multiplier",
+  "GainHelp": "Decimal from -5 to 5, step 0.1. Use a decimal point.",
+  "ScaleTitle": "Scale",
+  "ScaleHelp": "Range from 0.25 to 1.25, step 0.05. Used in the example calculation.",
+  "ModeCompact": "Compact"
+}
